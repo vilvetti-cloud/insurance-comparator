@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-11-30T15:54+03:00",
+  "checked_at": "2026-12-01T23:22+03:00",
   "companies": {
     "РЕСО-Гарантия": {
       "status": "unavailable",
@@ -365,7 +365,7 @@
     },
     "ВСК": {
       "status": "ok",
-      "verified_at": "2026-11-30T15:54+03:00",
+      "verified_at": "2026-12-01T23:22+03:00",
       "files": [
         {
           "file": "vsk/technical.pdf",
@@ -413,7 +413,7 @@
     },
     "Ренессанс Страхование": {
       "status": "ok",
-      "verified_at": "2026-11-30T15:54+03:00",
+      "verified_at": "2026-12-01T23:22+03:00",
       "files": [
         {
           "file": "renins/technical.pdf",
@@ -453,7 +453,7 @@
     },
     "АльфаСтрахование": {
       "status": "ok",
-      "verified_at": "2026-11-30T15:54+03:00",
+      "verified_at": "2026-12-01T23:22+03:00",
       "files": [
         {
           "file": "alfa/supporting/alfa-gap.pdf",
@@ -1196,7 +1196,7 @@
     },
     "Т-Страхование": {
       "status": "ok",
-      "verified_at": "2026-11-30T15:54+03:00",
+      "verified_at": "2026-12-01T23:22+03:00",
       "files": [
         {
           "file": "t-insurance/technical.pdf",
@@ -1224,7 +1224,7 @@
     },
     "СберСтрахование": {
       "status": "ok",
-      "verified_at": "2026-11-30T15:54+03:00",
+      "verified_at": "2026-12-01T23:22+03:00",
       "files": [
         {
           "file": "sber/technical.pdf",
@@ -1777,7 +1777,7 @@
     },
     "Совкомбанк Страхование": {
       "status": "ok",
-      "verified_at": "2026-11-30T15:54+03:00",
+      "verified_at": "2026-12-01T23:22+03:00",
       "files": [
         {
           "file": "sovcom/technical.pdf",
