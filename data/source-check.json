@@ -1,23 +1,22 @@
 {
   "version": 1,
-  "checked_at": "2026-12-01T23:22+03:00",
+  "checked_at": "2026-12-03T04:33+03:00",
   "companies": {
     "РЕСО-Гарантия": {
-      "status": "unavailable",
-      "verified_at": "2026-11-25T15:04+03:00",
+      "status": "ok",
+      "verified_at": "2026-12-03T04:33+03:00",
       "files": [
         {
           "file": "reso/technical.pdf",
           "url": "https://reso.ru/export/sites/reso/individual/auto/kasko/sredstv-avtotransporta-03022025.pdf",
-          "status": "unavailable",
-          "reason": "сайт не ответил"
+          "status": "unchanged"
         }
       ],
       "pages": [
         {
           "url": "https://reso.ru/individual/auto/kasko/",
-          "status": "unavailable",
-          "reason": "сайт не ответил",
+          "status": "unchanged",
+          "new_documents": [],
           "known_links": [
             "https://reso.ru/about/bazoviy_standart_zaschiti_prav.pdf",
             "https://reso.ru/about/bazovuy_standart.pdf",
@@ -28,8 +27,8 @@
         },
         {
           "url": "https://www.reso.ru/about/rules/",
-          "status": "unavailable",
-          "reason": "сайт не ответил",
+          "status": "unchanged",
+          "new_documents": [],
           "known_links": [
             "https://reso.ru/about/bazoviy_standart_zaschiti_prav.pdf",
             "https://reso.ru/about/bazovuy_standart.pdf",
@@ -95,6 +94,7 @@
             "https://reso.ru/about/rules/individual/auto/osago/osago-01-01-2025.pdf",
             "https://reso.ru/about/rules/individual/auto/osago/pravila-osago-polozhenie-cb-837.pdf",
             "https://reso.ru/about/rules/individual/auto/osago/pravila_osago_25.07.2023.pdf",
+            "https://reso.ru/about/rules/individual/auto/osago/rules-osago-2026-08-01.pdf",
             "https://reso.ru/about/rules/individual/auto/stolknovenie-23122024-base-tax.pdf",
             "https://reso.ru/about/rules/individual/auto/transportnyh-sredstv-SSG.pdf",
             "https://reso.ru/about/rules/individual/go_01-04-2023.pdf",
@@ -196,6 +196,8 @@
             "https://reso.ru/about/rules/tariffs_rules/corporate/insurance-of-construction-and-special-equipment_14052021.pdf",
             "https://reso.ru/about/rules/tariffs_rules/corporate/jur-lic-ognja-no-terrior-09-2026.pdf",
             "https://reso.ru/about/rules/tariffs_rules/corporate/jur-lic-ognja-terror-09-2026.pdf",
+            "https://reso.ru/about/rules/tariffs_rules/corporate/polozhenie-o-pravilakh-obyazatelnogo-strakhovaniya-grazhdanskoj-otvetstvennosti-vladelczev-opasnogo-obekta-za-prichinenie-vreda-v-rezultate-avarii-na-opasnom-oekte-v-redakczii-dejstvuyushhej-s-01012025.pdf",
+            "https://reso.ru/about/rules/tariffs_rules/corporate/pravila-strakhovaniya-stroitelnoj-i-speczialnoj-tekhniki-07052019-g.pdf",
             "https://reso.ru/about/rules/tariffs_rules/credit-rules-safe-with-tariffs-07052019.pdf",
             "https://reso.ru/about/rules/tariffs_rules/credit-rules-safe-with-tariffs-20012024.pdf",
             "https://reso.ru/about/rules/tariffs_rules/credit-trade-with-tariffs_20032020.pdf",
@@ -365,7 +367,7 @@
     },
     "ВСК": {
       "status": "ok",
-      "verified_at": "2026-12-01T23:22+03:00",
+      "verified_at": "2026-12-03T04:33+03:00",
       "files": [
         {
           "file": "vsk/technical.pdf",
@@ -389,8 +391,7 @@
         {
           "file": "ingos/technical.pdf",
           "url": "https://www.ingos.ru/docs/prav_strakh_ts-13-05-2025.pdf",
-          "status": "unavailable",
-          "reason": "сайт не ответил"
+          "status": "unchanged"
         },
         {
           "file": "ingos/supporting/ingos-gap-2025.pdf",
@@ -402,8 +403,8 @@
       "pages": [
         {
           "url": "https://www.ingos.ru/",
-          "status": "unavailable",
-          "reason": "сайт не ответил",
+          "status": "unchanged",
+          "new_documents": [],
           "known_links": [
             "https://www.ingos.ru/docs/informatsiya-postradavshim-Dagestan-v2.pdf",
             "https://www.ingos.ru/docs/politika-cookie.pdf"
@@ -413,7 +414,7 @@
     },
     "Ренессанс Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-01T23:22+03:00",
+      "verified_at": "2026-12-03T04:33+03:00",
       "files": [
         {
           "file": "renins/technical.pdf",
@@ -453,7 +454,7 @@
     },
     "АльфаСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-01T23:22+03:00",
+      "verified_at": "2026-12-03T04:33+03:00",
       "files": [
         {
           "file": "alfa/supporting/alfa-gap.pdf",
@@ -1196,7 +1197,7 @@
     },
     "Т-Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-01T23:22+03:00",
+      "verified_at": "2026-12-03T04:33+03:00",
       "files": [
         {
           "file": "t-insurance/technical.pdf",
@@ -1224,7 +1225,7 @@
     },
     "СберСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-01T23:22+03:00",
+      "verified_at": "2026-12-03T04:33+03:00",
       "files": [
         {
           "file": "sber/technical.pdf",
@@ -1777,7 +1778,7 @@
     },
     "Совкомбанк Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-01T23:22+03:00",
+      "verified_at": "2026-12-03T04:33+03:00",
       "files": [
         {
           "file": "sovcom/technical.pdf",
