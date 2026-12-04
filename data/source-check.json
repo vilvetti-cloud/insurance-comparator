@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checked_at": "2026-12-03T04:33+03:00",
+  "checked_at": "2026-12-04T06:52+03:00",
   "companies": {
     "РЕСО-Гарантия": {
       "status": "ok",
-      "verified_at": "2026-12-03T04:33+03:00",
+      "verified_at": "2026-12-04T06:52+03:00",
       "files": [
         {
           "file": "reso/technical.pdf",
@@ -367,7 +367,7 @@
     },
     "ВСК": {
       "status": "ok",
-      "verified_at": "2026-12-03T04:33+03:00",
+      "verified_at": "2026-12-04T06:52+03:00",
       "files": [
         {
           "file": "vsk/technical.pdf",
@@ -414,7 +414,7 @@
     },
     "Ренессанс Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-03T04:33+03:00",
+      "verified_at": "2026-12-04T06:52+03:00",
       "files": [
         {
           "file": "renins/technical.pdf",
@@ -454,7 +454,7 @@
     },
     "АльфаСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-03T04:33+03:00",
+      "verified_at": "2026-12-04T06:52+03:00",
       "files": [
         {
           "file": "alfa/supporting/alfa-gap.pdf",
@@ -1197,7 +1197,7 @@
     },
     "Т-Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-03T04:33+03:00",
+      "verified_at": "2026-12-04T06:52+03:00",
       "files": [
         {
           "file": "t-insurance/technical.pdf",
@@ -1225,7 +1225,7 @@
     },
     "СберСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-03T04:33+03:00",
+      "verified_at": "2026-12-04T06:52+03:00",
       "files": [
         {
           "file": "sber/technical.pdf",
@@ -1743,6 +1743,7 @@
             "https://sberbankins.ru/upload/iblock/f79/6ulov18zm6b37rkest1ixludin7tjx6h/OSBU-s-AZ_2022.pdf",
             "https://sberbankins.ru/upload/iblock/f79/Pravila-_104.pdf",
             "https://sberbankins.ru/upload/iblock/f86/djvtx1llx1w0unv1yoc9ylhymroj6wz3/Pravila-_130_2_548.pdf",
+            "https://sberbankins.ru/upload/iblock/fa3/zmtdv46lyv6d1h111wij4nsc6d9tle8m/Pravila-strakhovaniya-dlya-sayta.pdf",
             "https://sberbankins.ru/upload/iblock/fa5/f0hkzzf29kv86cu6j7nbhk6ud854t3by/Kompleksnye-pravila-imushchestvennogo-strakhovaniya-_-139.pdf",
             "https://sberbankins.ru/upload/iblock/fa6/y2e40a89s9pu2r7hb2n92nmr9fq77o8p/pravila_31_6.pdf",
             "https://sberbankins.ru/upload/iblock/fac/Pravilo-strakhovaniya-_-68.pdf",
@@ -1778,7 +1779,7 @@
     },
     "Совкомбанк Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-03T04:33+03:00",
+      "verified_at": "2026-12-04T06:52+03:00",
       "files": [
         {
           "file": "sovcom/technical.pdf",
