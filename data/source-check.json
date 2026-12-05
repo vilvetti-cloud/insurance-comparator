@@ -1,22 +1,23 @@
 {
   "version": 1,
-  "checked_at": "2026-12-04T06:52+03:00",
+  "checked_at": "2026-12-05T14:29+03:00",
   "companies": {
     "РЕСО-Гарантия": {
-      "status": "ok",
+      "status": "unavailable",
       "verified_at": "2026-12-04T06:52+03:00",
       "files": [
         {
           "file": "reso/technical.pdf",
           "url": "https://reso.ru/export/sites/reso/individual/auto/kasko/sredstv-avtotransporta-03022025.pdf",
-          "status": "unchanged"
+          "status": "unavailable",
+          "reason": "сайт не ответил"
         }
       ],
       "pages": [
         {
           "url": "https://reso.ru/individual/auto/kasko/",
-          "status": "unchanged",
-          "new_documents": [],
+          "status": "unavailable",
+          "reason": "сайт не ответил",
           "known_links": [
             "https://reso.ru/about/bazoviy_standart_zaschiti_prav.pdf",
             "https://reso.ru/about/bazovuy_standart.pdf",
@@ -27,8 +28,8 @@
         },
         {
           "url": "https://www.reso.ru/about/rules/",
-          "status": "unchanged",
-          "new_documents": [],
+          "status": "unavailable",
+          "reason": "сайт не ответил",
           "known_links": [
             "https://reso.ru/about/bazoviy_standart_zaschiti_prav.pdf",
             "https://reso.ru/about/bazovuy_standart.pdf",
@@ -367,7 +368,7 @@
     },
     "ВСК": {
       "status": "ok",
-      "verified_at": "2026-12-04T06:52+03:00",
+      "verified_at": "2026-12-05T14:29+03:00",
       "files": [
         {
           "file": "vsk/technical.pdf",
@@ -391,20 +392,21 @@
         {
           "file": "ingos/technical.pdf",
           "url": "https://www.ingos.ru/docs/prav_strakh_ts-13-05-2025.pdf",
-          "status": "unchanged"
+          "status": "unavailable",
+          "reason": "сайт не ответил"
         },
         {
           "file": "ingos/supporting/ingos-gap-2025.pdf",
           "url": "https://www.ingos.ru/docs/pravila_strahovania_dop_rashodov_gap-2025.pdf",
           "status": "unavailable",
-          "reason": "сайт отдал страницу вместо файла правил"
+          "reason": "сайт не ответил"
         }
       ],
       "pages": [
         {
           "url": "https://www.ingos.ru/",
-          "status": "unchanged",
-          "new_documents": [],
+          "status": "unavailable",
+          "reason": "сайт не ответил",
           "known_links": [
             "https://www.ingos.ru/docs/informatsiya-postradavshim-Dagestan-v2.pdf",
             "https://www.ingos.ru/docs/politika-cookie.pdf"
@@ -414,7 +416,7 @@
     },
     "Ренессанс Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-04T06:52+03:00",
+      "verified_at": "2026-12-05T14:29+03:00",
       "files": [
         {
           "file": "renins/technical.pdf",
@@ -454,7 +456,7 @@
     },
     "АльфаСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-04T06:52+03:00",
+      "verified_at": "2026-12-05T14:29+03:00",
       "files": [
         {
           "file": "alfa/supporting/alfa-gap.pdf",
@@ -1197,7 +1199,7 @@
     },
     "Т-Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-04T06:52+03:00",
+      "verified_at": "2026-12-05T14:29+03:00",
       "files": [
         {
           "file": "t-insurance/technical.pdf",
@@ -1225,7 +1227,7 @@
     },
     "СберСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-04T06:52+03:00",
+      "verified_at": "2026-12-05T14:29+03:00",
       "files": [
         {
           "file": "sber/technical.pdf",
@@ -1779,7 +1781,7 @@
     },
     "Совкомбанк Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-04T06:52+03:00",
+      "verified_at": "2026-12-05T14:29+03:00",
       "files": [
         {
           "file": "sovcom/technical.pdf",
