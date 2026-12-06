@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-05T14:29+03:00",
+  "checked_at": "2026-12-06T14:21+03:00",
   "companies": {
     "РЕСО-Гарантия": {
       "status": "unavailable",
@@ -368,7 +368,7 @@
     },
     "ВСК": {
       "status": "ok",
-      "verified_at": "2026-12-05T14:29+03:00",
+      "verified_at": "2026-12-06T14:21+03:00",
       "files": [
         {
           "file": "vsk/technical.pdf",
@@ -392,21 +392,20 @@
         {
           "file": "ingos/technical.pdf",
           "url": "https://www.ingos.ru/docs/prav_strakh_ts-13-05-2025.pdf",
-          "status": "unavailable",
-          "reason": "сайт не ответил"
+          "status": "unchanged"
         },
         {
           "file": "ingos/supporting/ingos-gap-2025.pdf",
           "url": "https://www.ingos.ru/docs/pravila_strahovania_dop_rashodov_gap-2025.pdf",
           "status": "unavailable",
-          "reason": "сайт не ответил"
+          "reason": "сайт отдал страницу вместо файла правил"
         }
       ],
       "pages": [
         {
           "url": "https://www.ingos.ru/",
-          "status": "unavailable",
-          "reason": "сайт не ответил",
+          "status": "unchanged",
+          "new_documents": [],
           "known_links": [
             "https://www.ingos.ru/docs/informatsiya-postradavshim-Dagestan-v2.pdf",
             "https://www.ingos.ru/docs/politika-cookie.pdf"
@@ -416,7 +415,7 @@
     },
     "Ренессанс Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-05T14:29+03:00",
+      "verified_at": "2026-12-06T14:21+03:00",
       "files": [
         {
           "file": "renins/technical.pdf",
@@ -456,7 +455,7 @@
     },
     "АльфаСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-05T14:29+03:00",
+      "verified_at": "2026-12-06T14:21+03:00",
       "files": [
         {
           "file": "alfa/supporting/alfa-gap.pdf",
@@ -1199,7 +1198,7 @@
     },
     "Т-Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-05T14:29+03:00",
+      "verified_at": "2026-12-06T14:21+03:00",
       "files": [
         {
           "file": "t-insurance/technical.pdf",
@@ -1227,7 +1226,7 @@
     },
     "СберСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-05T14:29+03:00",
+      "verified_at": "2026-12-06T14:21+03:00",
       "files": [
         {
           "file": "sber/technical.pdf",
@@ -1781,7 +1780,7 @@
     },
     "Совкомбанк Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-05T14:29+03:00",
+      "verified_at": "2026-12-06T14:21+03:00",
       "files": [
         {
           "file": "sovcom/technical.pdf",
