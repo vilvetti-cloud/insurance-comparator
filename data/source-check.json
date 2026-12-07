@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checked_at": "2026-12-06T14:21+03:00",
+  "checked_at": "2026-12-07T15:37+03:00",
   "companies": {
     "РЕСО-Гарантия": {
       "status": "unavailable",
@@ -368,7 +368,7 @@
     },
     "ВСК": {
       "status": "ok",
-      "verified_at": "2026-12-06T14:21+03:00",
+      "verified_at": "2026-12-07T15:37+03:00",
       "files": [
         {
           "file": "vsk/technical.pdf",
@@ -415,7 +415,7 @@
     },
     "Ренессанс Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-06T14:21+03:00",
+      "verified_at": "2026-12-07T15:37+03:00",
       "files": [
         {
           "file": "renins/technical.pdf",
@@ -455,7 +455,7 @@
     },
     "АльфаСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-06T14:21+03:00",
+      "verified_at": "2026-12-07T15:37+03:00",
       "files": [
         {
           "file": "alfa/supporting/alfa-gap.pdf",
@@ -1198,7 +1198,7 @@
     },
     "Т-Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-06T14:21+03:00",
+      "verified_at": "2026-12-07T15:37+03:00",
       "files": [
         {
           "file": "t-insurance/technical.pdf",
@@ -1226,7 +1226,7 @@
     },
     "СберСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-06T14:21+03:00",
+      "verified_at": "2026-12-07T15:41+03:00",
       "files": [
         {
           "file": "sber/technical.pdf",
@@ -1255,6 +1255,7 @@
             "https://sberbankins.ru/upload/files/doc/dtp.pdf",
             "https://sberbankins.ru/upload/files/doc/politika-obrabotki-cookie.pdf",
             "https://sberbankins.ru/upload/files/doc/prilozhenie-politika-pnd.pdf",
+            "https://sberbankins.ru/upload/iblock/061/ovnukvazatv3j57koon48mc095xkmjjb/Instruktsiya.-Kak-podat-zayavlenie-na-vozmeshchenie-po-kasko-02.12.pdf",
             "https://sberbankins.ru/upload/iblock/18c/xukxv4iggig7l0j67timiekatp7oukmk/Kak-oformit-evroprotokol-_-OSAGO_-Kasko.pdf",
             "https://sberbankins.ru/upload/iblock/37d/2jvkq4q7phzqns9j7x84zmx7edrm571m/Pravila-primeneniya-skidki-po-programmam-strakhovaniya-MoyeKasko.-Klassika_-MoyeKasko.-Start_-MoyeKasko.-Layt_.pdf",
             "https://sberbankins.ru/upload/iblock/58a/qhd1borgwcj2utlmxopy1fdqcjb9tn8c/Zayavlenie-o-sobytii_bez_DP.pdf",
@@ -1756,7 +1757,8 @@
             "https://sberbankins.ru/upload/iblock/ff9/39-ot-06.03.2019.pdf"
           ]
         }
-      ]
+      ],
+      "auto_updated_at": "2026-12-07T15:41+03:00"
     },
     "Югория": {
       "status": "unavailable",
@@ -1780,7 +1782,7 @@
     },
     "Совкомбанк Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-06T14:21+03:00",
+      "verified_at": "2026-12-07T15:37+03:00",
       "files": [
         {
           "file": "sovcom/technical.pdf",
