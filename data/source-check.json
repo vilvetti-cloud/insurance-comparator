@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "checked_at": "2026-12-08T16:55+03:00",
+  "checked_at": "2026-12-09T18:54+03:00",
   "companies": {
     "РЕСО-Гарантия": {
       "status": "ok",
-      "verified_at": "2026-12-08T16:55+03:00",
+      "verified_at": "2026-12-09T18:54+03:00",
       "files": [
         {
           "file": "reso/technical.pdf",
@@ -369,7 +369,7 @@
     },
     "ВСК": {
       "status": "ok",
-      "verified_at": "2026-12-08T16:55+03:00",
+      "verified_at": "2026-12-09T18:54+03:00",
       "files": [
         {
           "file": "vsk/technical.pdf",
@@ -416,7 +416,7 @@
     },
     "Ренессанс Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-08T16:55+03:00",
+      "verified_at": "2026-12-09T18:54+03:00",
       "files": [
         {
           "file": "renins/technical.pdf",
@@ -456,7 +456,7 @@
     },
     "АльфаСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-08T16:55+03:00",
+      "verified_at": "2026-12-09T18:54+03:00",
       "files": [
         {
           "file": "alfa/supporting/alfa-gap.pdf",
@@ -480,7 +480,7 @@
     },
     "Согласие": {
       "status": "ok",
-      "verified_at": "2026-12-08T16:55+03:00",
+      "verified_at": "2026-12-09T18:54+03:00",
       "files": [
         {
           "file": "soglasie/technical.pdf",
@@ -1199,7 +1199,7 @@
     },
     "Т-Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-08T16:55+03:00",
+      "verified_at": "2026-12-09T18:54+03:00",
       "files": [
         {
           "file": "t-insurance/technical.pdf",
@@ -1227,7 +1227,7 @@
     },
     "СберСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-08T16:56+03:00",
+      "verified_at": "2026-12-09T18:54+03:00",
       "files": [
         {
           "file": "sber/technical.pdf",
@@ -1759,8 +1759,7 @@
             "https://sberbankins.ru/upload/iblock/ff9/39-ot-06.03.2019.pdf"
           ]
         }
-      ],
-      "auto_updated_at": "2026-12-08T16:56+03:00"
+      ]
     },
     "Югория": {
       "status": "unavailable",
@@ -1784,7 +1783,7 @@
     },
     "Совкомбанк Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-08T16:55+03:00",
+      "verified_at": "2026-12-09T18:54+03:00",
       "files": [
         {
           "file": "sovcom/technical.pdf",
