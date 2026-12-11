@@ -1,22 +1,23 @@
 {
   "version": 1,
-  "checked_at": "2026-12-10T20:40+03:00",
+  "checked_at": "2026-12-11T21:58+03:00",
   "companies": {
     "РЕСО-Гарантия": {
-      "status": "ok",
+      "status": "unavailable",
       "verified_at": "2026-12-10T20:40+03:00",
       "files": [
         {
           "file": "reso/technical.pdf",
           "url": "https://reso.ru/export/sites/reso/individual/auto/kasko/sredstv-avtotransporta-03022025.pdf",
-          "status": "unchanged"
+          "status": "unavailable",
+          "reason": "сайт не ответил"
         }
       ],
       "pages": [
         {
           "url": "https://reso.ru/individual/auto/kasko/",
-          "status": "unchanged",
-          "new_documents": [],
+          "status": "unavailable",
+          "reason": "сайт не ответил",
           "known_links": [
             "https://reso.ru/about/bazoviy_standart_zaschiti_prav.pdf",
             "https://reso.ru/about/bazovuy_standart.pdf",
@@ -27,8 +28,8 @@
         },
         {
           "url": "https://www.reso.ru/about/rules/",
-          "status": "unchanged",
-          "new_documents": [],
+          "status": "unavailable",
+          "reason": "сайт не ответил",
           "known_links": [
             "https://reso.ru/about/bazoviy_standart_zaschiti_prav.pdf",
             "https://reso.ru/about/bazovuy_standart.pdf",
@@ -369,7 +370,7 @@
     },
     "ВСК": {
       "status": "ok",
-      "verified_at": "2026-12-10T20:40+03:00",
+      "verified_at": "2026-12-11T21:58+03:00",
       "files": [
         {
           "file": "vsk/technical.pdf",
@@ -416,7 +417,7 @@
     },
     "Ренессанс Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-10T20:40+03:00",
+      "verified_at": "2026-12-11T21:58+03:00",
       "files": [
         {
           "file": "renins/technical.pdf",
@@ -456,7 +457,7 @@
     },
     "АльфаСтрахование": {
       "status": "ok",
-      "verified_at": "2026-12-10T20:40+03:00",
+      "verified_at": "2026-12-11T21:58+03:00",
       "files": [
         {
           "file": "alfa/supporting/alfa-gap.pdf",
@@ -480,7 +481,7 @@
     },
     "Согласие": {
       "status": "ok",
-      "verified_at": "2026-12-10T20:40+03:00",
+      "verified_at": "2026-12-11T21:58+03:00",
       "files": [
         {
           "file": "soglasie/technical.pdf",
@@ -1199,7 +1200,7 @@
     },
     "Т-Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-10T20:40+03:00",
+      "verified_at": "2026-12-11T21:58+03:00",
       "files": [
         {
           "file": "t-insurance/technical.pdf",
@@ -1226,30 +1227,33 @@
       ]
     },
     "СберСтрахование": {
-      "status": "ok",
+      "status": "unavailable",
       "verified_at": "2026-12-10T20:40+03:00",
       "files": [
         {
           "file": "sber/technical.pdf",
           "url": "https://sberbankins.ru/upload/iblock/257/Pravila-dobrovolnogo-strakhovaniya-transportnykh-sredstv-_-85.1.pdf",
-          "status": "unchanged"
+          "status": "unavailable",
+          "reason": "сайт не ответил"
         },
         {
           "file": "sber/supporting/sber-349-2020.pdf",
           "url": "https://sberbankins.ru/upload/iblock/750/-349-ot-25.11.2020.pdf",
-          "status": "unchanged"
+          "status": "unavailable",
+          "reason": "сайт не ответил"
         },
         {
           "file": "sber/supporting/sber-gap-16-1.pdf",
           "url": "https://sberbankins.ru/upload/iblock/c2c/zjn30vv4p5vsvvmr88nfnm5vne7amz1t/Pravila-strakhovaniya-finansovykh-riskov-vladeltsev-transportnykh-sredstv-GAP-_-16.1.pdf",
-          "status": "unchanged"
+          "status": "unavailable",
+          "reason": "сайт не ответил"
         }
       ],
       "pages": [
         {
           "url": "https://sberbankins.ru/products/kasko/",
-          "status": "unchanged",
-          "new_documents": [],
+          "status": "unavailable",
+          "reason": "сайт не ответил",
           "known_links": [
             "https://sberbankins.ru/upload/2023/doc/perechen-partnerov-po-priemu-dokumentov-kasko.pdf",
             "https://sberbankins.ru/upload/docs/poryadok-raboti-s-zaprosami.pdf",
@@ -1269,8 +1273,8 @@
         },
         {
           "url": "https://sberbankins.ru/about/disclosure/",
-          "status": "unchanged",
-          "new_documents": [],
+          "status": "unavailable",
+          "reason": "сайт не ответил",
           "known_links": [
             "https://sberbankins.ru/upload/docs/poryadok-raboti-s-zaprosami.pdf",
             "https://sberbankins.ru/upload/files/doc/politika-obrabotki-cookie.pdf",
@@ -1783,7 +1787,7 @@
     },
     "Совкомбанк Страхование": {
       "status": "ok",
-      "verified_at": "2026-12-10T20:40+03:00",
+      "verified_at": "2026-12-11T21:58+03:00",
       "files": [
         {
           "file": "sovcom/technical.pdf",
